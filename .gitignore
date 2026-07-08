@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Archivos binarios/bloqueo de ETABS (no son código)
+PLANTILLA ETABS/
